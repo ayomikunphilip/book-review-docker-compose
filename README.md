@@ -50,8 +50,8 @@ Open `http://<VM_PUBLIC_IP>:3000`.
 - `docker compose down -v` deletes the database
 
 ## Screenshots
-![App](screenshots/app.png)
-![Containers](screenshots/status.png)
+![App](Screenshots/a6-s13.png)
+![Containers](Screenshots/a6-s10.png)
 
 ## Credits
 Original application by [Pravin Mishra](https://github.com/pravinmishraaws/book-review-app).
