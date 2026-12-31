@@ -12,7 +12,7 @@
   <img alt="MySQL" src="https://img.shields.io/badge/MySQL-8.4-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 </p>
 
-![Architecture](architecture.png)
+![Architecture](Screenshots/architecture.png)
 
 ## Overview
 
